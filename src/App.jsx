@@ -9,7 +9,7 @@ function App() {
   <section>
     <div>
       <h1>
-        Connect Four 
+        Coin Flip
       </h1>
     </div>
   </section>
