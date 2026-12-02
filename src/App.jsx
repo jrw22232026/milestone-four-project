@@ -1,13 +1,22 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
+/*import { useState } from 'react'
+import heroImg from './'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
-import './App.css'
+import './App.css'*/
 
 function App() {
   const [count, setCount] = useState(0)
+  <section>
+    <div>
+      <h1>
+        Connect Four 
+      </h1>
+    </div>
+  </section>
 
-  return (
+
+
+  /*return (
     <>
       <section id="center">
         <div className="hero">
@@ -119,4 +128,4 @@ function App() {
   )
 }
 
-export default App
+export default App*/
