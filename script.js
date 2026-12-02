@@ -2,7 +2,8 @@ let
 let 
 
 function flipCoin () {
-if 
+if heads 
+
 else 
 
 }
