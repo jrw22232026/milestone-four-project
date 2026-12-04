@@ -11,6 +11,7 @@ since "if else" statements are usually the default, I've started with that but p
 9. End game if: the total number of flips 
 * note - I think I will need to reassign some variables like I did in the mock interview 
 * note - change name of branch to "coin toss" or "coin flip"
+* note - make buttons larger and center them on page
 */
 
 
