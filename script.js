@@ -30,7 +30,7 @@ const totalFlipsDisplay = document.getElementbyId("total-flips")
 const historyDisplay = document.getElementbyId("history")
 
 function flipCoin(playerFlip) {
-    let randomNum = Math.random(); /*note - will have to add boolean logic to this action since "math.random" isn't automatically binary */
+    const randomNum = Math.random(); /*note - will have to add boolean logic to this action since "math.random" isn't automatically binary */
     let result = "";  
     /*I will reassign result because it will either be heads or tails */
     /* "Math" is the object and "random" is the function */
