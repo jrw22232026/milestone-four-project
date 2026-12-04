@@ -27,7 +27,7 @@ function flipCoin() {
 
     if (randomNum < 0.5) {
         result = "heads";
-        headcount = headsCount +1; 
+        headscount = headsCount +1; 
     }
 else 
 
