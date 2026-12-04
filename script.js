@@ -17,9 +17,13 @@ since "if else" statements are usually the default, I've started with that but p
 
 
 let totalFlips = 0;
-let tailsCount = 0;
+let tailsCount = 0:
 let headsCount = 0;
 let wins = 0;
+
+const headsBtn = document.getElementById("heads-btn");
+const tailsBtn = document.getElementById("tails-btn");
+const resetBtn = document.getElementById("reset-btn");
 
 function flipCoin(playerFlip) {
     let randomNum = Math.random(); /*note - will have to add boolean logic to this action since "math.random" isn't automatically binary */
