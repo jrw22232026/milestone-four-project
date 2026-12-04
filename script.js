@@ -8,7 +8,8 @@ since "if else" statements are usually the default, I've started with that but p
 6. Implement "math random" and "random number"
 7. If the randomized number is less than 0.5, generate "heads" as the result
 8. Else (aka equal to or greater than 0.5), generate "tails" as my result
-
+9. End game if: the total number of flips 
+* note - I think I will need to reassign some variables like I did in the mock interview 
 
 */
 
