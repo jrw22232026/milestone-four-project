@@ -41,6 +41,6 @@ if (playerFlip === result) {
     return "Congrats, you win!";
  } else {
    return "Sorry, try again"
-
+ 
 }
     console.log
