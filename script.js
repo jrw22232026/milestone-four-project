@@ -25,6 +25,10 @@ const headsBtn = document.getElementById("heads-btn");
 const tailsBtn = document.getElementById("tails-btn");
 const resetBtn = document.getElementById("reset-btn");
 const resultMessage = document.getElementById("total-flips");
+const winsDisplay = document.getElementbyId("wins")
+const totalFlipsDisplay = document.getElementbyId("total-flips")
+const historyDisplay = document.getElementbyId("history")
+
 function flipCoin(playerFlip) {
     let randomNum = Math.random(); /*note - will have to add boolean logic to this action since "math.random" isn't automatically binary */
     let result = "";  
