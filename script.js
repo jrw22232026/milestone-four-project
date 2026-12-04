@@ -34,4 +34,10 @@ else
     tailsCount = tailsCount +1; 
 
 }
+
+totalFlips=totalFlips + 1;
+if (playerFlip === result) {
+    wins = wins + 1;
+
+}
     console.log
