@@ -1,3 +1,11 @@
+/*Pseudo code: 
+1. let the number of flips start at zero 
+2. let the number of "heads" flip start at zero 
+3. Let the number of "tails" flip start at zero
+*/
+
+
+
 let 
 let 
 
