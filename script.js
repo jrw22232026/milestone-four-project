@@ -20,7 +20,7 @@ let tailsCount = 0;
 let headsCount = 0;
 let wins = 0;
 
-function flipCoin() {
+function flipCoin(playerFlip) {
     let randomNum = math.random(); /*note - will have to add boolean logic to this action since "math.random" isn't automatically binary */
     let result = "";  
     /*I will reassign result because it will either be heads or tails */
