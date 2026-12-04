@@ -2,6 +2,14 @@
 1. let the number of flips start at zero 
 2. let the number of "heads" flip start at zero 
 3. Let the number of "tails" flip start at zero
+4. let the number of "wins" start at zero 
+since "if else" statements are usually the default, I've started with that but pivot if needed
+5. Define my "Flipcoin function and implement binary logic since the only choices are heads and tails"
+6. Implement "math random" and "random number"
+7. If the randomized number is less than 0.5, generate "heads" as the result
+8. Else (aka equal to or greater than 0.5), generate "tails" as my result
+
+
 */
 
 
