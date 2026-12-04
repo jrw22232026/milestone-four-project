@@ -38,6 +38,9 @@ else
 totalFlips=totalFlips + 1;
 if (playerFlip === result) {
     wins = wins + 1;
+    return "Congrats, you win!";
+ } else {
+   return "Sorry, try again"
 
 }
     console.log
