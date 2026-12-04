@@ -30,6 +30,8 @@ function flipCoin() {
         headscount = headsCount +1; 
     }
 else 
+    result = "tails"
+    tailsCount = tailsCount +1; 
 
 }
     console.log
