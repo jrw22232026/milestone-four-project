@@ -72,7 +72,7 @@ lastFlipDate.setTime(Date.now());
 if (playerFlip === result) {
     wins++;
     scoreboard[0] = wins;
-
+    
 latestWins.unshift(result);
 if(latestWins.length > 3) {
     latestWins.pop();
