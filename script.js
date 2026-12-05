@@ -67,6 +67,11 @@ if (flipHistory.length > 5) {
 
 lastFlipDate.setTime(Date.now());
 
+if (playerFlip === result) {
+    wins++;
+    scoreboard[0] = wins;
+}
+
 /* if (playerFlip === result) {
     wins = wins + 1;
     return "Congrats, you win!";
