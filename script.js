@@ -94,7 +94,8 @@ winsDisplay.textContent = scoreboard[0];
 totalFlipsDisplay.textContent = 0;
 flipsRemainingDisplay.textContent = 10;
 historyDisplay.textContent = "none yet";
-resultMessage.textContent = "score reset: click 'heads' or 'tails' to display";
+resultMessage.textContent = "score reset: click 'heads' or 'tails' button to play";
+timeDisplay.textContent = "currently unflipped"
 }
 
  
