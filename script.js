@@ -17,7 +17,7 @@ since "if else" statements are usually the default, I've started with that but p
 var gameTitle = "Coin Toss Game";
 
 let totalFlips = 0;
-let tailsCount = 0:
+let tailsCount = 0;
 let headsCount = 0;
 let wins = 0;
 let flipsRemaining = 10;
