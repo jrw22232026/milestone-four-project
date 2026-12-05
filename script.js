@@ -98,6 +98,11 @@ resultMessage.textContent = "score reset: click 'heads' or 'tails' button to pla
 timeDisplay.textContent = "currently unflipped"
 }
 
+headsBtn.addEventListener("click, function"() {
+    flipCoin("Heads");
+});
+
+
  
 
     console.log
