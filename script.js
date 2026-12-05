@@ -82,7 +82,7 @@ resultMessage.textContent = gameTitle + ": You guessed " + playerFlip + " and yo
 } else { 
 const losses = totalFlips - wins;
 scoreboard[1] = losses;
-resultMessage.textContent = gameTitle = ": You guessed " + result + " and you lost :(" + scoreboard[1];
+resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost :( Total losses: " + scoreboard[1];
 }
 
 /* if (playerFlip === result) {
