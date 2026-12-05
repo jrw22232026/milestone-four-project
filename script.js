@@ -22,6 +22,10 @@ let headsCount = 0;
 let wins = 0;
 let flipsRemaining = 10;
 
+const coinSides = [["heads", "tails"]];
+const flipHistory = [];
+const gameStatus = ["Not started"];
+
 const lastFlipDate = new Date(2026, 12, 4);
 
 /*  */
