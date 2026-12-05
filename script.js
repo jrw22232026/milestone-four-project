@@ -34,7 +34,7 @@ const tailsBtn = document.getElementById("tails-btn");
 const resetBtn = document.getElementById("reset-btn");
 const resultMessage = document.getElementById("total-flips");
 const winsDisplay = document.getElementbyId("wins")
-const totalFlipsDisplay = document.getElementbyId("total-flips")
+const totalFlipsDisplay = document.getElementbyId("result-message")
 const historyDisplay = document.getElementbyId("history")
 
 function flipCoin(playerFlip) {
