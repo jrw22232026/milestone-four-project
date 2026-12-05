@@ -54,6 +54,12 @@ const firstLetter = result[0];
 if (playerFlip >0) {
     totalFLIPS++;
 }
+/* adding an "if" statement to decrease the value of the remaining flips available) */
+
+if (flipsRemaining > 0) {
+    flipsRemaining--;
+}
+
 
 /* if (playerFlip === result) {
     wins = wins + 1;
