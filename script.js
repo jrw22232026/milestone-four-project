@@ -14,12 +14,14 @@ since "if else" statements are usually the default, I've started with that but p
 * note - make buttons larger and center them on page
 */
 
-
+var gameTitle = "Coin Toss Game";
 
 let totalFlips = 0;
 let tailsCount = 0:
 let headsCount = 0;
 let wins = 0;
+
+/*  */
 
 const headsBtn = document.getElementById("heads-btn");
 const tailsBtn = document.getElementById("tails-btn");
