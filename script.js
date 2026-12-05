@@ -70,7 +70,6 @@ lastFlipDate.setTime(Date.now());
 if (playerFlip === result) {
     wins++;
     scoreboard[0] = wins;
-}
 
 latestWins.unshift(result);
 if(latestWins.length > 3) {
@@ -98,12 +97,12 @@ resultMessage.textContent = "score reset: click 'heads' or 'tails' button to pla
 timeDisplay.textContent = "currently unflipped"
 }
 
-headsBtn.addEventListener("click, function"() {
+headsBtn.addEventListener("click", function() {
     flipCoin("Heads");
 });
 
-tailsBtn.addEventListener("click, function"() {
+tailsBtn.addEventListener("click", function() {
     flipCoin("Tails");
 });
 
-resetBtn.addEventListender("click, resetGame");
+resetBtn.addEventListender("click", resetGame);
