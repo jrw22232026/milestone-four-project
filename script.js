@@ -51,6 +51,9 @@ function flipCoin(playerFlip) {
 }
 
 const firstLetter = result[0];
+if (playerFlip >0) {
+    totalFLIPS++;
+}
 
 /* if (playerFlip === result) {
     wins = wins + 1;
