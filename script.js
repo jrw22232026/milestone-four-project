@@ -91,12 +91,11 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
  } else {
    return "Sorry, try again" */
 
-winsDisplay.textContent = scoreboard[0];
-totalFlipsDisplay.textContent = 0;
-flipsRemainingDisplay.textContent = 10;
-historyDisplay.textContent = "none yet";
-resultMessage.textContent = "score reset: click 'heads' or 'tails' button to play";
-timeDisplay.textContent = "not flipped yet";
+winsDisplay.textContent = scoreboard[0]; 
+totalFlipsDisplay.textContent = totalFlips; 
+flipsRemainingDisplay.textContent = flipsRemaining; 
+historyDisplay.textContent = flipHistory.join(", "); 
+timeDisplay.textContent = lastFlipDate.toLocaleTimeString(); 
 }
 
 headsBtn.addEventListener("click", function() {
