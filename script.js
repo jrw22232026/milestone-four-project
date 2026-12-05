@@ -42,14 +42,12 @@ function flipCoin(playerFlip) {
     let result = "";  
     /*I will reassign result because it will either be heads or tails */
     /* "Math" is the object and "random" is the function */
-    if (randomNum < 0.5) {
-        result = "heads";
-        headscount = headsCount +1; 
-    }
-else 
-    result = "tails"
-    tailsCount = tailsCount +1; 
+    /* note - change to nested arrays and indexing */
 
+    if (randomNum < 0.5) {
+        result = coinSides[0][0];
+    } else {
+    result = coinSides[0][1];
 }
 
 totalFlips=totalFlips + 1;
