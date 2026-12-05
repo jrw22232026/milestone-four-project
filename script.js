@@ -72,6 +72,10 @@ if (playerFlip === result) {
     scoreboard[0] = wins;
 }
 
+latestWins.unshift(result);
+if(latestWins.length > 3) {
+    latestWins.pop();
+}
 /* if (playerFlip === result) {
     wins = wins + 1;
     return "Congrats, you win!";
