@@ -76,11 +76,19 @@ latestWins.unshift(result);
 if(latestWins.length > 3) {
     latestWins.pop();
 }
+
+resultMessage.textContent = gameTitle + ": You guessed " + playerFlip + " and you won!"
+} else { 
+const losses = totalFlips - wins;
+scoreboard[1] = losses;
+resultMessage.textContent = gameTitle = ": You guessed " + result + " and you lost :(" + scoreboard[1];
+}
+
 /* if (playerFlip === result) {
     wins = wins + 1;
     return "Congrats, you win!";
  } else {
    return "Sorry, try again" */
  
-}
+
     console.log
