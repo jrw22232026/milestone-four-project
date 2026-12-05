@@ -102,6 +102,9 @@ headsBtn.addEventListener("click, function"() {
     flipCoin("Heads");
 });
 
+tailsBtn.addEventListener("click, function"() {
+    flipCoin("Tails");
+});
 
  
 
