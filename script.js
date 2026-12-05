@@ -107,8 +107,3 @@ tailsBtn.addEventListener("click, function"() {
 });
 
 resetBtn.addEventListender("click, resetGame");
-
-
- 
-
-    console.log
