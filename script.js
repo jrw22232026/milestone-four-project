@@ -20,7 +20,7 @@ let headsCount = 0;
 let wins = 0;
 let flipsRemaining = 10;
 
-const coinSides = [["heads", "tails"]];
+const coinSides = [["Heads", "Tails"]];
 const flipHistory = [];
 const scoreboard = [0,0]; 
 const latestWins = [];
