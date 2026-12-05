@@ -15,7 +15,6 @@ since "if else" statements are usually the default, I've started with that but p
 */
 
 var gameTitle = "Coin Toss Game";
-
 let totalFlips = 0;
 let headsCount = 0;
 let wins = 0;
@@ -23,7 +22,8 @@ let flipsRemaining = 10;
 
 const coinSides = [["heads", "tails"]];
 const flipHistory = [];
-const gameStatus = ["Not started"];
+const scoreboard = [0,0]; 
+const latestWins = [];
 
 const lastFlipDate = new Date(2026, 12, 4);
 
@@ -59,6 +59,7 @@ if (playerFlip >0) {
 if (flipsRemaining > 0) {
     flipsRemaining--;
 }
+
 
 
 /* if (playerFlip === result) {
