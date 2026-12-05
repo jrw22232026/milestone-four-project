@@ -82,13 +82,21 @@ resultMessage.textContent = gameTitle + ": You guessed " + playerFlip + " and yo
 const losses = totalFlips - wins;
 scoreboard[1] = losses;
 resultMessage.textContent = gameTitle = ": You guessed " + result + " and you lost :(" + scoreboard[1];
-}
+
 
 /* if (playerFlip === result) {
     wins = wins + 1;
     return "Congrats, you win!";
  } else {
    return "Sorry, try again" */
+
+winsDisplay.textContent = scoreboard[0];
+totalFlipsDisplay.textContent = 0;
+flipsRemainingDisplay.textContent = 10;
+historyDisplay.textContent = "none yet";
+resultMessage.textContent = "score reset: click 'heads' or 'tails' to display";
+}
+
  
 
     console.log
