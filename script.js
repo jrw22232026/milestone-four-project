@@ -17,7 +17,6 @@ since "if else" statements are usually the default, I've started with that but p
 var gameTitle = "Coin Toss Game";
 
 let totalFlips = 0;
-let tailsCount = 0;
 let headsCount = 0;
 let wins = 0;
 let flipsRemaining = 10;
@@ -28,7 +27,7 @@ const gameStatus = ["Not started"];
 
 const lastFlipDate = new Date(2026, 12, 4);
 
-/*  */
+
 
 const headsBtn = document.getElementById("heads-btn");
 const tailsBtn = document.getElementById("tails-btn");
