@@ -60,7 +60,10 @@ if (flipsRemaining > 0) {
     flipsRemaining--;
 }
 
-
+flipHistory.push(firstLetter) = result[0];
+if (flipHistory.length > 5) {
+    flipHistory.shift();
+}
 
 /* if (playerFlip === result) {
     wins = wins + 1;
