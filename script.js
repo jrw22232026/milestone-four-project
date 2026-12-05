@@ -54,7 +54,7 @@ function flipCoin(playerFlip) {
 
 const firstLetter = result[0];
 if (playerFlip.length > 0) {
-    totalFLIPS++;
+    totalFlips++;
 }
 /* adding an "if" statement to decrease the value of the remaining flips available) */
 
