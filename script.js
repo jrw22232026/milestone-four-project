@@ -62,7 +62,7 @@ if (flipsRemaining > 0) {
     flipsRemaining--;
 }
 
-flipHistory.push(firstLetter) = result[0];
+flipHistory.push(firstLetter);
 if (flipHistory.length > 5) {
     flipHistory.shift();
 }
