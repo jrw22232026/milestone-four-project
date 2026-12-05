@@ -32,9 +32,9 @@ const lastFlipDate = new Date(2026, 12, 4);
 const headsBtn = document.getElementById("heads-btn");
 const tailsBtn = document.getElementById("tails-btn");
 const resetBtn = document.getElementById("reset-btn");
-const resultMessage = document.getElementById("total-flips");
+const resultMessage = document.getElementById("result-message");
 const winsDisplay = document.getElementbyId("wins")
-const totalFlipsDisplay = document.getElementbyId("result-message")
+const totalFlipsDisplay = document.getElementbyId("total-flips")
 const historyDisplay = document.getElementbyId("history")
 
 function flipCoin(playerFlip) {
