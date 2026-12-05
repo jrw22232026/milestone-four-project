@@ -96,7 +96,7 @@ totalFlipsDisplay.textContent = 0;
 flipsRemainingDisplay.textContent = 10;
 historyDisplay.textContent = "none yet";
 resultMessage.textContent = "score reset: click 'heads' or 'tails' button to play";
-timeDisplay.textContent = "currently unflipped"
+timeDisplay.textContent = "not flipped yet";
 }
 
 headsBtn.addEventListener("click", function() {
