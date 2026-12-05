@@ -22,6 +22,8 @@ let headsCount = 0;
 let wins = 0;
 let flipsRemaining = 10;
 
+const lastFlipDate = new Date(2026, 12, 4);
+
 /*  */
 
 const headsBtn = document.getElementById("heads-btn");
