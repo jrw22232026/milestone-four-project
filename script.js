@@ -12,6 +12,7 @@ since "if else" statements are usually the default, I've started with that but p
 * note - I think I will need to reassign some variables like I did in the mock interview 
 * note - change name of branch to "coin toss" or "coin flip"
 * note - make buttons larger and center them on page
+
 */
 
 var gameTitle = "Coin Toss Game";
@@ -92,7 +93,7 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
    return "Sorry, try again" */
 
 winsDisplay.textContent = scoreboard[0]; 
-totalFlipsDisplay.textContent = totalFlips; 
+totalFlipsDisplay.textContent = [0]; 
 flipsRemainingDisplay.textContent = flipsRemaining; 
 historyDisplay.textContent = flipHistory.join(", "); 
 timeDisplay.textContent = lastFlipDate.toLocaleTimeString(); 
