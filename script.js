@@ -97,6 +97,7 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     totalFlips = 0;
     flipsRemaining = 10;
     headsCount = 0;
+    scoreboard[0] = 0;
   
 
     winsDisplay.textContent = scoreboard[0]; 
