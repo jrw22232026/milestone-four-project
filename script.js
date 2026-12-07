@@ -55,9 +55,8 @@ function flipCoin(playerFlip) {
     winsDisplay.textContent = scoreboard[0]; 
     totalFlipsDisplay.textContent = [0]; 
     flipsRemainingDisplay.textContent = 10; 
-    historyDisplay.textContent = "None yet"; 
-    timeDisplay.textContent = "Not flipped yet";
-    resultMessage.textContent = "Click a button to toss the coin or reset the game";
+    
+}
 }
 
 const firstLetter = result[0];
