@@ -105,15 +105,10 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     headsCount = 0;
     scoreboard[0] = 0;
     scoreboard[1] = 0;
-    latestwins.length = 0;
+    latestWins.length = 0;
     flipHistory.length = 0; 
-  
-    historyDisplay.textContent = "None yet"; 
-    timeDisplay.textContent = "Not flipped yet";
-    resultMessage.textContent = "Click a button to toss the coin or reset the game";
-
-}
-
+   }
+   
 headsBtn.addEventListener("click", function() {
     flipCoin("Heads");
 });
