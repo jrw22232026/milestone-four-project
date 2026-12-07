@@ -108,6 +108,9 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     latestwins.length = 0;
     flipHistory.length = 0; 
   
+    historyDisplay.textContent = "None yet"; 
+    timeDisplay.textContent = "Not flipped yet";
+    resultMessage.textContent = "Click a button to toss the coin or reset the game";
 
 }
 
