@@ -91,7 +91,7 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     return "Congrats, you win!";
  } else {
    return "Sorry, try again" */
-
+}
    function resetGame() {
     wins = 0;
     totalFlips = 0;
@@ -118,6 +118,5 @@ headsBtn.addEventListener("click", function() {
 tailsBtn.addEventListener("click", function() {
     flipCoin("Tails");
 });
-
 
 resetBtn.addEventListender("click", resetGame);
