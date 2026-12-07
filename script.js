@@ -60,7 +60,7 @@ function flipCoin(playerFlip) {
     resultMessage.textContent = "Click a button to flip the coin or reset the game"; 
 
  }
-}
+
 
 
 const firstLetter = result[0];
@@ -94,6 +94,7 @@ resultMessage.textContent = gameTitle + ": You guessed " + playerFlip + " and yo
 const losses = totalFlips - wins;
 scoreboard[1] = losses;
 resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost :( Total losses: " + scoreboard[1];
+}
 }
 
 /* if (playerFlip === result) {
