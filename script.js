@@ -97,13 +97,14 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     totalFlips = 0;
     flipsRemaining = 10;
     headsCount = 0;
-   }
+  
 
-winsDisplay.textContent = scoreboard[0]; 
-totalFlipsDisplay.textContent = [0]; 
-flipsRemainingDisplay.textContent = 10; 
-historyDisplay.textContent = "None yet"; 
-timeDisplay.textContent = lastFlipDate.toLocaleTimeString(); 
+    winsDisplay.textContent = scoreboard[0]; 
+    totalFlipsDisplay.textContent = [0]; 
+    flipsRemainingDisplay.textContent = 10; 
+    historyDisplay.textContent = "None yet"; 
+    timeDisplay.textContent = "Not flipped yet";
+    resultMessage.textContent = "Click a button to toss the coin or reset the game";
 }
 
 headsBtn.addEventListener("click", function() {
