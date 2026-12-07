@@ -94,7 +94,7 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
 
 winsDisplay.textContent = scoreboard[0]; 
 totalFlipsDisplay.textContent = [0]; 
-flipsRemainingDisplay.textContent = flipsRemaining; 
+flipsRemainingDisplay.textContent = 10; 
 historyDisplay.textContent = flipHistory.join(", "); 
 timeDisplay.textContent = lastFlipDate.toLocaleTimeString(); 
 }
