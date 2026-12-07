@@ -119,4 +119,4 @@ tailsBtn.addEventListener("click", function() {
     flipCoin("Tails");
 });
 
-resetBtn.addEventListender("click", resetGame);
+resetBtn.addEventListener("click", resetGame);
