@@ -50,14 +50,18 @@ function flipCoin(playerFlip) {
     if (randomNum < 0.5) {
         result = coinSides[0][0];
     } else {
-    result = coinSides[0][1];
 
+    result = coinSides[0][1];
     winsDisplay.textContent = scoreboard[0]; 
     totalFlipsDisplay.textContent = [0]; 
     flipsRemainingDisplay.textContent = 10; 
-    
+    historyDisplay.textContent = "None yet"; 
+    timeDisplay.textContent = "Not flipped yet"; 
+    resultMessage.textContent = "Click a button to flip the coin or reset the game"; 
+
+ }
 }
-}
+
 
 const firstLetter = result[0];
 if (playerFlip.length > 0) {
@@ -108,7 +112,7 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
     latestWins.length = 0;
     flipHistory.length = 0; 
    }
-   
+
 headsBtn.addEventListener("click", function() {
     flipCoin("Heads");
 });
