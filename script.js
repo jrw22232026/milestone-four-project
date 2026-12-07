@@ -92,7 +92,12 @@ resultMessage.textContent = gameTitle + ": Landed on " + result + " and you lost
  } else {
    return "Sorry, try again" */
 
-   function resetGame() {}
+   function resetGame() {
+    wins = 0;
+    totalFlips = 0;
+    flipsRemaining = 10;
+    headsCount = 0;
+   }
 
 winsDisplay.textContent = scoreboard[0]; 
 totalFlipsDisplay.textContent = [0]; 
