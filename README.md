@@ -1,4 +1,4 @@
-Coin Toss Game
+## Coin Toss Game ##
 
 Welcome to the Coin Toss Game! This interactive game enables players to choose "heads" or "tails" for each of their coin flips, and see if it matches the computer-generated coin flip 
 
